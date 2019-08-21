@@ -6,4 +6,5 @@ za sledeci commit plan je napraviti asteroid![](https://github.com/MATF-RG18/RG9
 # 3.commit
 ## Konstruisani meteori i programirano njihovo kretanje,implementirano grubo ispisivanje skora
 
-za sledeci komit plan je obraditi kolizije broda sa meteorima,popravljen skor, srediti kod i konstruisati kanister.![](skrinsotovi/Screenshot from 2019-08-21 14-26-41.png)
+za sledeci komit plan je obraditi kolizije broda sa meteorima,popravljen skor, srediti kod i konstruisati kanister
+https://raw.githubusercontent.com/MATF-RG18/RG97-asteroid-field/master/skrinsotovi/Screenshot%20from%202019-08-21%2014-26-41.png
