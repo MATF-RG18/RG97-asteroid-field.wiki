@@ -1,4 +1,9 @@
 # 2.commit
-## Napravljen svemirski brodic koj se moze kretati levo-desno, implementirane rotacije i zumiranje radi lakseg modelovanja objekata (koje ce na kraju biti skinute).
+## Konstruisan svemirski brodic koj se moze kretati levo-desno, implementirane rotacije i zumiranje radi lakseg modelovanja objekata (koje ce na kraju biti skinute).
 
 za sledeci commit plan je napraviti asteroid![](https://github.com/MATF-RG18/RG97-asteroid-field/blob/master/skrinsotovi/Screenshot%20from%202019-04-01%2013-38-06.png?raw=true)
+
+# 3.commit
+## Konstruisani meteori i programirano njihovo kretanje,implementirano grubo ispisivanje skora
+
+za sledeci komit plan je obraditi kolizije broda sa meteorima,popravljen skor, srediti kod i konstruisati kanister.![](skrinsotovi/Screenshot from 2019-08-21 14-26-41.png)
