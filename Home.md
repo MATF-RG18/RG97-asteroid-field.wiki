@@ -14,3 +14,7 @@ za sledeci komit plan je obraditi kolizije broda sa meteorima,popravljen skor.
 
 za sledeci commit planirano popravljanje koda.![](https://raw.githubusercontent.com/MATF-RG18/RG97-asteroid-field/master/skrinsotovi/Screenshot%20from%202019-08-24%2019-28-43.png)
 ![](https://raw.githubusercontent.com/MATF-RG18/RG97-asteroid-field/master/skrinsotovi/Screenshot%20from%202019-08-24%2019-29-09.png)
+
+# 5.commit
+## Doteran kod.
+plan za sledeci je pravljenje goriva.
