@@ -18,3 +18,9 @@ za sledeci commit planirano popravljanje koda.![](https://raw.githubusercontent.
 # 5.commit
 ## Doteran kod.
 plan za sledeci je pravljenje goriva.
+
+# 6.commit
+## Konstruisano bure i isprogramirana njegova funkcija u programu,
+dodato ubrzavanje tokom vremena,
+pomeranje kamere radi boljeg efekta
+![](https://raw.githubusercontent.com/MATF-RG18/RG97-asteroid-field/master/skrinsotovi/Screenshot%20from%202019-08-25%2016-42-43.png)
